@@ -128,19 +128,19 @@ The dashboard contains five pages:
 ## Dashboard Screenshots
 
 ### 1. Executive Overview
-![Executive Overview](power%20bi/overall.jpg)
+![overall](power%20bi/overall.jpg)
 
 ### 2. Sales Analysis
-![Sales Analysis](power%20bi/sales%20analysis.jpg)
+![sales analysis](power%20bi/sales%20analysis.jpg)
 
 ### 3. Product Analysis
-![Product Analysis](power%20bi/product%20analysis.jpg)
+![product analysis](power%20bi/product%20analysis.jpg)
 
 ### 4. Customer Analysis
-![Customer Analysis](power%20bi/customer_analysis.png)
+![customer_analysis](power%20bi/customer_analysis.png)
 
 ### 5. Profitability Analysis
-![Profitbility Analysis](power%20bi/profitbility_analysis.png)
+![profitbility_analysis](power%20bi/profitbility_analysis.png)
 
 ## Business Recommendations
 
