@@ -128,7 +128,7 @@ The dashboard contains five pages:
 ## Dashboard Screenshots
 
 ### 1. Executive Overview
-![overall](power%20bi/overall.JPG)
+![overall](power%20bi/overall.jpg)
 
 ### 2. Sales Analysis
 ![sales analysis](power%20bi/sales%20analysis.jpg)
