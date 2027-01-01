@@ -140,7 +140,7 @@ The dashboard contains five pages:
 ![Customer Analysis](power%20bi/customer_analysis.png)
 
 ### 5. Profitability Analysis
-![Profitability Analysis](power%20bi/profitbility_analysis.png)
+![Profitbility Analysis](power%20bi/profitbility_analysis.png)
 
 ## Business Recommendations
 
@@ -171,7 +171,7 @@ Retail Sales & Business Performance Analysis/
 │   ├── sales analysis.jpg
 │   ├── product analysis.jpg
 │   ├── customer analysis.png
-│   ├── profitability analysis.png
+│   ├── profitbility analysis.png
 │   └── Retail_Sales_Business_Performance_Dashboard.pbix
 │
 └── README.md
